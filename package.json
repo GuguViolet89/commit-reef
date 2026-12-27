@@ -1,0 +1,13 @@
+{
+  "name": "commit-reef",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Render a year of GitHub contributions as an animated underwater SVG.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "reef": "node src/cli.mjs",
+    "examples": "node scripts/examples.mjs"
+  }
+}

@@ -1,0 +1,24 @@
+name: Commit Reef
+description: Publish a year of GitHub contributions as an underwater SVG on the reef-output branch
+branding:
+  icon: anchor
+  color: blue
+inputs:
+  username:
+    description: GitHub user whose contributions to plot
+    default: ${{ github.repository_owner }}
+  theme:
+    description: Ocean palette (lagoon, abyss or aurora)
+    default: lagoon
+  animated:
+    description: Animate the submarines and sonar scan (true or false)
+    default: 'true'
+  token:
+    description: GitHub token with contents write access to the calling repository
+    default: ${{ github.token }}
+outputs:
+  url:
+    description: Raw URL of reef.svg on the reef-output branch
+runs:
+  using: node24
+  main: src/action.mjs
